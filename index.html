@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Comissão - Distribuidora Route 66</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="calculator-card">
+      <div class="header">
+        <h2>Calculadora de Comissões</h2>
+        <p class="subtitle">Distribuidora Route 66</p>
+      </div>
+
+      <div class="form-group">
+        <label for="vendasDisplay">Total Vendido no Mês (R$)</label>
+        <div class="input-wrapper">
+          <span class="currency-prefix">R$</span>
+          <input
+            type="text"
+            id="vendasDisplay"
+            placeholder="0,00"
+            inputmode="numeric"
+          />
+        </div>
+      </div>
+
+      <button id="btnCalcular">
+        <i class="fa-solid fa-calculator"></i> Calcular Comissão
+      </button>
+
+      <div id="resultado" class="result-box" style="display: none"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
